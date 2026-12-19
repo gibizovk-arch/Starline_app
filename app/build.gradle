@@ -1,0 +1,12 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'ru.my.starline'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'ru.my.starline'
+        minSdk 26
+        targetSdk 34
+        versionCode 1
+        versionName '0.1'
+    }
+}
